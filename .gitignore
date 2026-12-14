@@ -1,0 +1,34 @@
+# Build artifacts & binaries
+build/
+*.o
+*.d
+*.a
+*.so
+*.dylib
+*.exe
+cfg2toml
+
+# Generated Flex/Bison sources
+src/lex.yy.cpp
+src/parser.tab.cpp
+src/parser.tab.hpp
+src/location.hh
+src/position.hh
+src/stack.hh
+
+# Archives & temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.tmp
+*.log
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
